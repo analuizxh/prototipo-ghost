@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tumblr Feed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <h1 class="logo">Uniteratura</h1>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <div class="create-buttons">
+            <button class="btn-create" id="btnText">
+                <svg class="icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+                Texto
+            </button>
+            <button class="btn-create" id="btnQuote">
+                <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z" />
+                </svg>
+                Citação
+            </button>
+        </div>
+
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <img id="modalAvatar" src="https://api.dicebear.com/7.x/croodles/svg?seed=voce" alt="Avatar" class="avatar">
+                    <button class="btn-close" id="btnCloseModal">
+                        <svg class="icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <input type="text" id="postTitle" class="input-title" placeholder="Título">
+                    <textarea id="postContent" class="textarea-content" rows="6" placeholder="Experimenta! Coloca qualquer coisa."></textarea>
+                    <input type="text" id="postTags" class="input-tags" placeholder="#adicionar tags">
+                    <div class="modal-footer">
+                        <button class="btn-cancel" id="btnCancel">Fechar</button>
+                        <div class="footer-right">
+                            <button class="btn-visibility">
+                                Para todo mundo
+                                <svg class="icon-small" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </button>
+                            <button class="btn-post" id="btnPost">Postar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="feed" class="feed"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
